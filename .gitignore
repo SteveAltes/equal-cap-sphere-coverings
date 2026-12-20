@@ -1,0 +1,14 @@
+# Exact data are carried by the original archive and restored by unpack.py.
+/cases/
+/rotations/
+/previous/
+/replayed-*/
+/replayed_reference/
+/design-*.csv
+/SloaneData.zip
+/cohn.html
+/source.json
+.venv/
+__pycache__/
+*.pyc
+*.so

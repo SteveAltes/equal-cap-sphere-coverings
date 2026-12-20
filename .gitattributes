@@ -1,0 +1,4 @@
+# Preserve the exact bytes checked against the archive, including on Windows.
+* -text
+*.zip binary
+*.png binary

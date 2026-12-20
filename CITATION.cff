@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: >-
+  Cite the version consulted and include the contribution statement.
+  Steve Altes and Remy Altes directed the research. Perplexity Computer
+  performed the research, mathematics, algorithm design, programming,
+  computations, proofs, writing and initial self-review.
+title: "Improved equal-cap coverings of the two-sphere at 157 point counts"
+authors:
+  - family-names: Altes
+    given-names: Steve
+  - family-names: Altes
+    given-names: Remy
+  - name: Perplexity Computer
+date-released: 2026-12-19
+repository-code: "https://github.com/SteveAltes/equal-cap-sphere-coverings"
+abstract: >-
+  Computer-assisted bounds for 160 explicit equal-cap coverings, including
+  strict comparisons with 180 archived layouts at 157 point counts. A design
+  with 7,652 centers covers the sphere at a field radius of 1.4497 degrees
+  where the archived 7,682-center design misses a direction. Global
+  optimality and historical priority are not claimed.
+keywords:
+  - spherical covering
+  - equal spherical caps
+  - convex hull
+  - icosahedral symmetry
+  - telescope tiling
+  - computer-assisted proof

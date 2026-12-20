@@ -1,0 +1,16 @@
+{
+  "85": {"seed":"Thomson", "flips":[[16,47],[31,84]]},
+  "87": {"seed":"HSS", "flips":[[42,71],[38,83],[49,77]]},
+  "93": {"seed":"HSS", "flips":[[16,68]]},
+  "95": {"seed":"HSS", "flips":[[33,52],[47,63],[13,71]]},
+  "100":{"seed":"repulsion","rng":433,"trial":195,"power":1,"iterations":90,
+         "flips":[[20,26],[36,61],[41,78]]},
+  "102":{"seed":"HSS", "flips":[[77,85]]},
+  "106":{"seed":"HSS", "flips":[[10,75]]},
+  "115":{"seed":"HSS", "flips":[[105,109]]},
+  "116":{"seed":"repulsion","rng":449,"trial":31,"power":1,"iterations":90,
+         "flips":[[39,60],[4,8],[30,97]]},
+  "120":{"seed":"repulsion","rng":453,"trial":10,"power":1,"iterations":140,
+         "flips":[[45,68],[92,99]]},
+  "127":{"seed":"HSS", "flips":[[6,71],[35,26],[51,54],[103,113]]}
+}
